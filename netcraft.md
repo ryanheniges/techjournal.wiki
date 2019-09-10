@@ -1,0 +1,1 @@
+https://searchdns.netcraft.com/?host=smcvt.edu&x=8&y=12

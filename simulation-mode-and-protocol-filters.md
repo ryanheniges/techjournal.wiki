@@ -1,0 +1,1 @@
+* **Simulation mode** allows you a step by step view of packet movement on the network. Simply hit simulation mode to freeze time, move it one hop at a time with the forward arrow. Packets can be viewed at any moment, realtime can be resumed at any moment.

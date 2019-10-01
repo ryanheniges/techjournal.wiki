@@ -1,0 +1,1 @@
+* **NAT** configuration: "ip route (network address) (subnet mask) (destination ip)"

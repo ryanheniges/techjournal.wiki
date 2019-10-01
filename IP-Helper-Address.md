@@ -1,0 +1,1 @@
+* **ip helper-address** is a way to configure a router to forward DHCP broadcasts to the actual DHCP server. done by entering "ip helper-address"

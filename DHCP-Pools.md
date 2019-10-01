@@ -1,0 +1,1 @@
+* **DHCP Pools** allows you to configure a DHCP range. Set Default gateway, starting IP address, subnet mask, range is set via max users

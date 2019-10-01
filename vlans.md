@@ -1,0 +1,2 @@
+* **configure multiple interfaces:** (config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
+* **set vlan for configured interfaces** (config-if-range)switchport access vlan x (defines the vlan for all ports in the range)

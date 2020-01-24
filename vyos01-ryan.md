@@ -12,3 +12,17 @@ _set interfaces ethernet eth0 vrrp vrrp‐group 154 priority 150_
 _commit_
 
 _save_
+
+* eth1
+
+_set interfaces ethernet eth0 vrrp vrrp‐group 10_
+
+_set interfaces ethernet eth0 vrrp vrrp‐group 10 virtual‐address 10.0.5.1/24_
+
+_set interfaces ethernet eth0 vrrp vrrp‐group 10 preempt true_
+
+_set interfaces ethernet eth0 vrrp vrrp‐group 10 priority 150_
+
+_commit_
+
+_save_

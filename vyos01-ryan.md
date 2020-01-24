@@ -1,3 +1,5 @@
+NAT for port 22 and 80, inbound eth0 to 10.0.5.100 (web01)
+
 Guide from here: https://wiki.vyos.net/wiki/1.1.0/VRRP
 
 * eth0

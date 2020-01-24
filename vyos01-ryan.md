@@ -1,0 +1,1 @@
+https://wiki.vyos.net/wiki/1.1.0/VRRP

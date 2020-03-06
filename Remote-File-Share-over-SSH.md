@@ -11,6 +11,7 @@ For this first project, I plan to research SSHFS and install it on client system
 ## References
 https://github.com/billziss-gh/sshfs-win
 https://github.com/libfuse/sshfs
+https://github.com/billziss-gh/winfsp/wiki
 
 # Build Procedures
 ## Remote File Share
@@ -29,3 +30,10 @@ Since SSHFS mounts the remote file share using SSH, you should initially confirm
 <pre>sudo apt update
 sudo apt install sshfs
 </pre>
+
+## Windows 10
+* Hostname: wks-sec440
+* IP: 10.0.5.201
+
+### Installing SSHFS-WIN
+First, this requires a program called [WinFsp 2020](https://github.com/billziss-gh/winfsp/releases/tag/v1.6), which is a tool that is used for developing and using file systems on Windows.

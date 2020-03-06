@@ -45,6 +45,7 @@ champuser@xubuntu-lan:~$
 </pre>
 Note: we are mounting the home directory of 'champuser' on the remote device, but we can mount any existing file on the remote directory using the above command, but with: champuser@10.0.5.33:/home/champuser/_existingdirectory_
 
+Changes in /home/champuser/champuserremote will now copy over to /home/champuser on xubuntu-wan via SSH.
 
 ## Windows 10
 * Hostname: wks-sec440

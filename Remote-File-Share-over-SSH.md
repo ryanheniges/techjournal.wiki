@@ -16,8 +16,16 @@ https://github.com/libfuse/sshfs
 ## Remote File Share
 * Hostname: xubuntu-wan
 * IP: 10.0.5.33
+
 Since SSHFS uses SSH for mounting the remote file share, as long as the host with the file share on it can accept SSH connections, there is no configuration needed on the 'server' side.
-<pre> test </pre>
 
 ## Ubuntu
+* Hostname: xubuntu-lan
+* IP: 10.0.5.6
 Since SSHFS mounts the remote file share using SSH, you should initially confirm the SSH connection to the remote device.
+<pre> ssh champuser@10.0.5.33 </pre>
+
+### Installing SSHFS
+<pre> sudo apt update
+sudo apt install sshfs
+</pre>

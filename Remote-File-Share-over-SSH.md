@@ -18,7 +18,7 @@ https://github.com/billziss-gh/winfsp/wiki
 * Hostname: xubuntu-wan
 * IP: 10.0.5.33
 
-Since SSHFS uses SSH for mounting the remote file share, as long as the host with the file share on it can accept SSH connections, there is no configuration needed on the 'server' side.
+ Since SSHFS uses SSH for mounting the remote file share, as long as the host with the file share on it can accept SSH connections, there is no configuration needed on the 'server' side.
 
 ## Ubuntu
 * Hostname: xubuntu-lan

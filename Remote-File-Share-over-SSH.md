@@ -1,0 +1,14 @@
+## Ryan's Privacy Technology Research and Prototype Proposal
+[SSHFS](https://github.com/libfuse/sshfs) is an Open Source client that allows for mounting a remote filesystem over SSH. SSHFS does not need to be installed on the server, the client with SSHFS just needs an SSH connection to the server.
+* https://linuxize.com/post/how-to-use-sshfs-to-mount-remote-directories-over-ssh/
+
+# Overview
+(In my original project proposal, I aimed to mount a share from fs01, but in application this is intended for mounting a share on a linux device, so I’m using a share on my ubuntu-wan).
+For this first project, I plan to research SSHFS and install it on client systems such as Ubuntu and Windows 10. I will be using the ubuntu-wan box for the device that the file share exists on, and my goal is to dive into the differences between mounting the File Share on Windows and Linux. The diagram below outlines
+
+[Diagram]
+
+
+References
+https://github.com/billziss-gh/sshfs-win
+https://github.com/libfuse/sshfs

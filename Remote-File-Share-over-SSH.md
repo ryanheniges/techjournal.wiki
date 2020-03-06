@@ -12,6 +12,7 @@ For this first project, I plan to research SSHFS and install it on client system
 https://github.com/billziss-gh/sshfs-win
 https://github.com/libfuse/sshfs
 https://github.com/billziss-gh/winfsp/wiki
+https://www.digitalocean.com/community/tutorials/how-to-use-sshfs-to-mount-remote-file-systems-over-ssh
 
 # Build Procedures
 ## Remote File Share
@@ -47,6 +48,18 @@ champuser@xubuntu-lan:~$
 Note: we are mounting the home directory of 'champuser' on the remote device, but we can mount any existing file on the remote directory using the above command, but with: champuser@10.0.5.33:/home/champuser/_existingdirectory_
 
 Changes in /home/champuser/champuserremote will now copy over to /home/champuser on xubuntu-wan via SSH.
+
+### Permanent mounting
+To mount permanently, add the mounting command to /etc/fstab file
+
+<pre>sudo vim /etc/fstab
+</pre>
+
+At the bottom, add:
+
+<pre>sshfs#champuser@10.0.5.33:/home/champuser /home/champuser/champuserremote
+</pre>
+
 
 ## Windows 10
 * Hostname: wks-sec440

@@ -39,7 +39,7 @@ On xubuntu-lan, create a directory where the remote file share will be mounted t
 champuser@xubuntu-lan:~$ mkdir ./champuserremote
 </pre>
 
-Then, run an sshfs command to mount the remote directory:
+Then, run the following sshfs command to mount a remote directory:
 <pre>champuser@xubuntu-lan:~$ sshfs champuser@10.0.5.33:/home/champuser /home/champuser/champuserremote
 champuser@10.0.5.33's password:
 champuser@xubuntu-lan:~$

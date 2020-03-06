@@ -6,7 +6,7 @@
 (In my original project proposal, I aimed to mount a share from fs01, but in application this is intended for mounting a share on a linux device, so I’m using a share on my ubuntu-wan).
 For this first project, I plan to research SSHFS and install it on client systems such as Ubuntu and Windows 10. I will be using the ubuntu-wan box for the device that the file share exists on, and my goal is to dive into the differences between mounting the File Share on Windows and Linux. The diagram below outlines
 
-
+[[https://user-images.githubusercontent.com/55116641/76043957-f4e0f180-5f26-11ea-96b5-b11db9bcd144.png]]
 
 References
 https://github.com/billziss-gh/sshfs-win

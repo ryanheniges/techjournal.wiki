@@ -43,7 +43,7 @@ Then, run an sshfs command to mount the remote directory:
 champuser@10.0.5.33's password:
 champuser@xubuntu-lan:~$
 </pre>
-Note: we are mounting the home directory of 'champuser' on the remote device, but we can mount any existing file on the remote directory using champuser@10.0.5.33:/home/champuser/_existingdirectory_
+Note: we are mounting the home directory of 'champuser' on the remote device, but we can mount any existing file on the remote directory using the above command, but with: champuser@10.0.5.33:/home/champuser/_existingdirectory_
 
 
 ## Windows 10

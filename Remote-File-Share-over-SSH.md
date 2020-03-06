@@ -35,5 +35,9 @@ sudo apt install sshfs
 * Hostname: wks-sec440
 * IP: 10.0.5.201
 
+### Installing Windows File System Proxy
+A prerequisite for SSHFS-WIN is a program called [WinFsp 2020](https://github.com/billziss-gh/winfsp/releases/tag/v1.6), which is a tool that is used for developing and using file systems on Windows.
+
 ### Installing SSHFS-WIN
-First, this requires a program called [WinFsp 2020](https://github.com/billziss-gh/winfsp/releases/tag/v1.6), which is a tool that is used for developing and using file systems on Windows.
+Install using the MSI from [here](https://github.com/billziss-gh/sshfs-win/releases).
+

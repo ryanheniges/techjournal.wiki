@@ -60,7 +60,13 @@ Install using the MSI from [here](https://github.com/billziss-gh/sshfs-win/relea
 
 ### Mounting File Share
 To mount a remote file share, go to Windows file explorer, right click on PC and select 'Map network drive...'
+
 ![](https://user-images.githubusercontent.com/55116641/76046484-08dc2180-5f2e-11ea-9f9f-f1330e10fd43.PNG))
 
-Select a letter for the remote drive to use, and then 
+Select a letter for the remote drive to use, and then in the folder field, enter:
+<pre>\\sshfs\champuser@10.0.5.33<\pre>
+NOTE: Same as with SSHFS on Ubuntu, we can mount any existing file on the remote directory using the following syntax for the file path: \\sshfs\champuser@10.0.5.33[\_existingdirectory_]
+
 ![](https://user-images.githubusercontent.com/55116641/76046489-0aa5e500-5f2e-11ea-8189-32637181996a.PNG)
+
+Changes in Z: will now copy over to /home/champuser on xubuntu-wan via SSH.

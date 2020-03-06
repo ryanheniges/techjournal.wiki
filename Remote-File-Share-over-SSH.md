@@ -23,6 +23,7 @@ https://github.com/billziss-gh/winfsp/wiki
 ## Ubuntu
 * Hostname: xubuntu-lan
 * IP: 10.0.5.6
+
 Since SSHFS mounts the remote file share using SSH, you should initially confirm the SSH connection to the remote device.
 <pre> ssh champuser@10.0.5.33 </pre>
 

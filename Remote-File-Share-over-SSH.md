@@ -8,6 +8,9 @@ For this first project, I plan to research SSHFS and install it on client system
 
 [[https://user-images.githubusercontent.com/55116641/76043957-f4e0f180-5f26-11ea-96b5-b11db9bcd144.png]]
 
-References
+# References
 https://github.com/billziss-gh/sshfs-win
 https://github.com/libfuse/sshfs
+
+## Build Procedures
+# Initial Tests

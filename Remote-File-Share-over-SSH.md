@@ -26,6 +26,6 @@ Since SSHFS mounts the remote file share using SSH, you should initially confirm
 <pre> ssh champuser@10.0.5.33 </pre>
 
 ### Installing SSHFS
-<pre> sudo apt update
+<pre>sudo apt update
 sudo apt install sshfs
 </pre>

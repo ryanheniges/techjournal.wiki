@@ -68,7 +68,9 @@ Select a letter for the remote drive to use, and then in the folder field, enter
 \\sshfs\champuser@10.0.5.33
 </pre>
 
-NOTE: Same as with SSHFS on Ubuntu, we can mount any existing file on the remote directory using the following syntax for the file path: \\sshfs\champuser@10.0.5.33[\_existingdirectory_]
+NOTE: As with SSHFS on Ubuntu, we should be able to mount any existing file on the remote directory using the following syntax for the file path: \\sshfs\champuser@10.0.5.33[\_existingdirectory_]
+
+However, this function does not appear to be functioning in the current release: https://superuser.com/questions/1423371/sshfs-remote-directory-mounting-syntax
 
 ![](https://user-images.githubusercontent.com/55116641/76046489-0aa5e500-5f2e-11ea-8189-32637181996a.PNG)
 

@@ -58,5 +58,9 @@ A prerequisite for SSHFS-WIN is a program called [WinFsp 2020](https://github.co
 ### Installing SSHFS-WIN
 Install using the MSI from [here](https://github.com/billziss-gh/sshfs-win/releases).
 
+### Mounting File Share
+To mount a remote file share, go to Windows file explorer, right click on PC and select 'Map network drive...'
 ![](https://user-images.githubusercontent.com/55116641/76046484-08dc2180-5f2e-11ea-9f9f-f1330e10fd43.PNG))
+
+Select a letter for the remote drive to use, and then 
 ![](https://user-images.githubusercontent.com/55116641/76046489-0aa5e500-5f2e-11ea-8189-32637181996a.PNG)

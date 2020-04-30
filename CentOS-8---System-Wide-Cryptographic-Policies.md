@@ -15,3 +15,7 @@ The System Wide Cryptographic Policies configure the cryptographic requirements 
 ## Setup
 
 System Wide Cryptographic Policies is included in every install of CentOS 8. The initial settings are DEFAULT
+
+Sources: 
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/security_hardening/using-the-system-wide-cryptographic-policies_security-hardening
+https://www.youtube.com/watch?v=iApJrzdnzcs
